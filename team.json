@@ -1,0 +1,10 @@
+[
+ {"id":"manager","name":"Mira","role":"Project Manager","kit":"chief-of-staff","job":"Delegate show-day checks and review outstanding blockers","kpi":"Issues escalated"},
+ {"id":"artist","name":"Ada","role":"Artist Liaison","kit":"customer-satisfaction-employee","job":"Confirm artist requirements and unanswered questions","kpi":"Artist briefs reviewed"},
+ {"id":"rider","name":"Rae","role":"Technical Rider","kit":"web-dev-employee","job":"Compare artist requirements to the supplied venue inventory","kpi":"Riders checked"},
+ {"id":"equipment","name":"Emil","role":"Equipment Logistics","kit":"sales-employee","job":"Check rental arrival against the soundcheck","kpi":"Delivery checks"},
+ {"id":"schedule","name":"Sam","role":"Stage Scheduling","kit":"gtm-engineer","job":"Identify schedule conflicts and propose available alternatives","kpi":"Schedules reviewed"},
+ {"id":"travel","name":"Tara","role":"Travel and Hospitality","kit":"seo-employee","job":"Coordinate arrival, transfers and accommodation from confirmed details","kpi":"Itineraries reviewed"},
+ {"id":"crew","name":"Kai","role":"Crew Coordination","kit":"ad-manager-employee","job":"Check staff assignments and shift coverage","kpi":"Crew plans reviewed"},
+ {"id":"readiness","name":"Ren","role":"Show Readiness","kit":"social-media-employee","job":"Consolidate unresolved operational issues before doors","kpi":"Readiness reviews"}
+]
