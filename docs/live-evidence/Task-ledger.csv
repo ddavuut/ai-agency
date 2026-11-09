@@ -1,0 +1,7 @@
+Task ID,Created,Assigned by,Agent,Title,Description,Priority,Status,Output,Completion time,Deadline,Blocker
+1,2026-11-08T21:50:15.552Z,Boss,manager,Verify CDJs before soundcheck,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Assigned task #2 to Equipment Logistics.,2026-11-08T21:50:15.762Z,2026-11-10T16:00Z,
+2,2026-11-08T21:50:15.762Z,Project Manager,equipment,Verify CDJs before soundcheck,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Delivery is scheduled by soundcheck.,2026-11-08T21:50:31.737Z,2026-11-10T16:00Z,
+3,2026-11-08T21:50:44.253Z,Boss,schedule,Confirm revised stage schedule,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Delivery is scheduled by soundcheck.,2026-11-08T21:50:44.514Z,2026-11-10T16:00Z,
+4,2026-11-09T12:05:01.974Z,Boss,manager,Verify CDJs before soundcheck,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Assigned task #5 to Equipment Logistics.,2026-11-09T12:05:02.224Z,2026-11-10T16:00Z,
+5,2026-11-09T12:05:02.224Z,Project Manager,equipment,Verify CDJs before soundcheck,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Delivery is scheduled by soundcheck.,2026-11-09T12:05:24.761Z,2026-11-10T16:00Z,
+6,2026-11-09T12:05:40.860Z,Boss,schedule,Confirm revised stage schedule,Compare the confirmed rental delivery with the soundcheck.,High,Completed,Delivery is scheduled by soundcheck.,2026-11-09T12:05:41.091Z,2026-11-10T16:00Z,

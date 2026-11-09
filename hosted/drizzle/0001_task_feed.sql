@@ -1,0 +1,1 @@
+CREATE TABLE task_feed (id INTEGER PRIMARY KEY, record TEXT NOT NULL);

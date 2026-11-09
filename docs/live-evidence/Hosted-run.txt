@@ -1,0 +1,10 @@
+Boss sign-in successful
+8 employees
+Assigned #4 to Project Manager
+Equipment #5: CDJs arrives 30 minutes after soundcheck. Confirm an earlier delivery or reschedule soundcheck.
+#5 Verify CDJs before soundcheck — CDJs arrives 30 minutes after soundcheck. Confirm an earlier delivery or reschedule soundcheck.
+Corrected delivery: Delivery is scheduled by soundcheck.
+History: Queued > In Progress > Blocked > Queued > In Progress > Completed
+Direct specialist task #6 completed
+Project Manager (2), Equipment Logistics (2), Stage Scheduling (2) in the last seven days.
+Weekly CSV downloaded

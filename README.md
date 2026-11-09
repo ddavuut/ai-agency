@@ -20,3 +20,13 @@ On Windows, finish Apps Script setup first, then run CONNECT-GOOGLE.cmd and rest
 
 ## Run both services on one Docker host
 Install Docker with Compose. Put BOSS_PASSWORD in a private .env file in this directory. Also set GOOGLE_BRIDGE_URL and GOOGLE_BRIDGE_KEY there when available. Use docker compose up -d --build and docker compose logs dashboard pull-model to check startup. The model downloads into a volume. For production, place a TLS reverse proxy on this host in front of 127.0.0.1:8080, attach a domain and set COOKIE_SECURE=1 before recreating the dashboard. Persistent storage keeps the task DB and downloaded model. Keep this host on for daily reporting. Docker hosting requires an existing host and sufficient memory for qwen3:4b. Do not delete the volumes while collecting evidence.
+
+## Published course dashboard
+https://pulse-room-operations-dv8.uzayclt.chatgpt.site
+
+The deployed Worker source and D1 migration are in hosted/. The current HTTPS instance uses persistent D1 records and a Boss login. The Node version runs separately for local development. The real hosted test produced tasks #4–6 on 9 November. Its transcript and a task ledger snapshot are in docs/live-evidence. Open-ended model tasks require a configured model endpoint. Demonstration inputs are fictional; database records come from executing the application.
+
+For the public instance, open Reports → Connect Google Sheets and daily email. Download the personalized Apps Script and run setup in your own Google account. This creates a Sheet from the live ledger, syncs every five minutes and schedules an evening email. Keep the personalized script private. The generic source without its runtime credential is under hosted/google/. Do not commit your private script, demo credentials or email screenshots.
+
+Davud's task ledger: https://docs.google.com/spreadsheets/d/1wk-B9bmVpKjU2JicFdKn_Qwq8wAszrSkxzzN_gBQKSk/edit
+On 9 November 2026 all six hosted task IDs and their statuses were copied to the Tasks tab and read back for verification. The Site's daily report schedule was enabled at 18:00 Europe/Riga. The downloaded Apps Script uses this same ledger ID. Running setup also installs five-minute synchronization and daily email from the executing Google account.
